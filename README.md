@@ -4,7 +4,7 @@ A simple and beginner-friendly firewall script using **iptables**.
 This script blocks all traffic by default and allows only essential outbound connections.
 
 It save the rules at the `fw.rules` file. Then you should create and enable a .service (persistence_firewall.service) for initialize in the boot by root.
-For this, look the [Persistence file Section](#usage)
+For this, look the [Persistence file Section](#-usage)
 
 It was created for learning purposes and to help people who have difficulties configuring a basic Linux firewall.
 
