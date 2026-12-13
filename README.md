@@ -3,10 +3,11 @@
 A simple and beginner-friendly firewall script using **iptables**.  
 This script blocks all traffic by default and allows only essential outbound connections.
 
+It save the rules at the `fw.rules` file. Then you should create and enable a .service (persistence_firewall.service) for initialize in the boot by root.
+For this, look the [Persistence file Section](#usage)
+
 It was created for learning purposes and to help people who have difficulties configuring a basic Linux firewall.
 
-
-To use the persistence firewall file, copy it to /etc/systemd/system and enable it using the systemctl command.
 
 
 ---
@@ -75,29 +76,6 @@ If you are connected via SSH, running this script may disconnect you
 This firewall does not handle IPv6
 
 This script is intended for learning and basic setups, not enterprise environments.
-
-
----
-
-
-## 💪 Persistence
-
-This script applies firewall rules at runtime.
-
-Firewall rule persistence is distribution-dependent and is NOT handled by this script.
-
-Examples:
-
-### Debian / Ubuntu
-Use iptables-persistent to restore rules at boot.
-
-### Arch Linux
-Create a systemd service using iptables-restore.
-
-### RHEL / CentOS
-Use iptables-services.
-
-Please refer to your distribution documentation for persistence.
 
 
 ---
