@@ -1,4 +1,3 @@
-<a id="begin"></a>
 # Simple iptables Firewall
 
 A simple and beginner-friendly firewall script using **iptables**.  
