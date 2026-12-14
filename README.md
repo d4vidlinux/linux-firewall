@@ -59,7 +59,7 @@ It was created for learning purposes and to help people who have difficulties co
 
 4. Persistence file:
     ```bash
-    cp persistence_firewall.service /etc/systemd/system
+    sudo cp persistence_firewall.service /etc/systemd/system
     sudo cp fw_iptables.sh /root
     sudo systemctl daemon-reload
     sudo systemctl enable persistence_firewall.service
